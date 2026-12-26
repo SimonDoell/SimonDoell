@@ -1,5 +1,5 @@
 **Contact me under:**
-  doell.simonf@gmail.com
+  doell.simon@proton.me
 
 <!--
 ## About me
